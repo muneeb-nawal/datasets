@@ -1,0 +1,332 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-07",
+  "bq_sources": [
+    {
+      "id": "bq-source-001",
+      "name": "UCI ML Repository - Classification Datasets",
+      "project_id": "muneeb-nawal-datasets",
+      "dataset_id": "uci_ml_classification",
+      "description": "Classification datasets sourced from UCI Machine Learning Repository",
+      "tables": [
+        {
+          "table_id": "breast_cancer",
+          "description": "Wisconsin Breast Cancer dataset for binary classification",
+          "rows": 699,
+          "columns": 11,
+          "local_file": "BreastCancer.csv",
+          "schema": [
+            {"name": "Id", "type": "INTEGER"},
+            {"name": "Cl.thickness", "type": "INTEGER"},
+            {"name": "Cell.size", "type": "INTEGER"},
+            {"name": "Cell.shape", "type": "INTEGER"},
+            {"name": "Marg.adhesion", "type": "INTEGER"},
+            {"name": "Epith.c.size", "type": "INTEGER"},
+            {"name": "Bare.nuclei", "type": "INTEGER"},
+            {"name": "Bl.cromatin", "type": "INTEGER"},
+            {"name": "Normal.nucleoli", "type": "INTEGER"},
+            {"name": "Mitoses", "type": "INTEGER"},
+            {"name": "Class", "type": "STRING"}
+          ],
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "healthcare", "task": "classification"}
+        },
+        {
+          "table_id": "ionosphere",
+          "description": "Ionosphere radar signal classification dataset",
+          "rows": 351,
+          "columns": 35,
+          "local_file": "Ionosphere.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "physics", "task": "classification"}
+        },
+        {
+          "table_id": "glass",
+          "description": "Glass identification dataset for multi-class classification",
+          "rows": 214,
+          "columns": 10,
+          "local_file": "Glass.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "chemistry", "task": "classification"}
+        },
+        {
+          "table_id": "pima_indians_diabetes",
+          "description": "Pima Indians Diabetes dataset for binary classification",
+          "rows": 768,
+          "columns": 9,
+          "local_file": "PimaIndiansDiabetes.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "healthcare", "task": "classification"}
+        },
+        {
+          "table_id": "house_votes_84",
+          "description": "1984 US Congressional Voting Records dataset",
+          "rows": 435,
+          "columns": 17,
+          "local_file": "HouseVotes84.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "politics", "task": "classification"}
+        },
+        {
+          "table_id": "letter_recognition",
+          "description": "Letter image recognition dataset for multi-class classification",
+          "rows": 20000,
+          "columns": 17,
+          "local_file": "LetterRecognition.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "computer_vision", "task": "classification"}
+        },
+        {
+          "table_id": "sonar",
+          "description": "Sonar signal classification (mines vs rocks)",
+          "rows": 208,
+          "columns": 61,
+          "local_file": "Sonar.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "signal_processing", "task": "classification"}
+        },
+        {
+          "table_id": "zoo",
+          "description": "Zoo animal classification dataset",
+          "rows": 101,
+          "columns": 18,
+          "local_file": "Zoo.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "biology", "task": "classification"}
+        }
+      ],
+      "connection": {
+        "type": "bigquery",
+        "auth_method": "service_account",
+        "location": "US"
+      }
+    },
+    {
+      "id": "bq-source-002",
+      "name": "Financial & Economic Datasets",
+      "project_id": "muneeb-nawal-datasets",
+      "dataset_id": "financial_economic",
+      "description": "Financial market and economic indicator datasets",
+      "tables": [
+        {
+          "table_id": "smarket",
+          "description": "S&P 500 stock market returns (2001-2005)",
+          "rows": 1250,
+          "columns": 9,
+          "local_file": "Smarket.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "finance", "task": "time_series"}
+        },
+        {
+          "table_id": "weekly",
+          "description": "Weekly S&P stock market returns data",
+          "rows": 1089,
+          "columns": 9,
+          "local_file": "Weekly.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "finance", "task": "time_series"}
+        },
+        {
+          "table_id": "yahoo_close",
+          "description": "Yahoo Finance closing prices for multiple stocks",
+          "rows": 1258,
+          "columns": 6,
+          "local_file": "yahoo_close.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "finance", "task": "time_series"}
+        },
+        {
+          "table_id": "bank_marketing",
+          "description": "Bank marketing campaign results - full dataset",
+          "rows": 45211,
+          "columns": 17,
+          "local_file": "bank-full.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "banking", "task": "classification"}
+        },
+        {
+          "table_id": "economics",
+          "description": "US economic indicators time series (ggplot2 dataset)",
+          "rows": 574,
+          "columns": 6,
+          "local_file": "economics.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "economics", "task": "time_series"}
+        }
+      ],
+      "connection": {
+        "type": "bigquery",
+        "auth_method": "service_account",
+        "location": "US"
+      }
+    },
+    {
+      "id": "bq-source-003",
+      "name": "Retail & E-Commerce Datasets",
+      "project_id": "muneeb-nawal-datasets",
+      "dataset_id": "retail_ecommerce",
+      "description": "Retail sales, customer, and order datasets",
+      "tables": [
+        {
+          "table_id": "supermarket_sales",
+          "description": "Supermarket sales transactions dataset",
+          "rows": 1000,
+          "columns": 17,
+          "local_file": "supermarket_sales.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "retail", "task": "regression"}
+        },
+        {
+          "table_id": "diamonds",
+          "description": "Diamond pricing dataset with cut, color, clarity attributes",
+          "rows": 53940,
+          "columns": 10,
+          "local_file": "diamonds.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "retail", "task": "regression"}
+        },
+        {
+          "table_id": "olist_orders",
+          "description": "Brazilian e-commerce orders dataset (45-day window)",
+          "rows": 2000,
+          "columns": 8,
+          "local_file": "olist_orders_45d.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "ecommerce", "task": "forecasting"}
+        },
+        {
+          "table_id": "user_orders_hourofday",
+          "description": "User order patterns by hour of day",
+          "rows": 206209,
+          "columns": 3,
+          "local_file": "user_orders_hourofday.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "ecommerce", "task": "analysis"}
+        }
+      ],
+      "connection": {
+        "type": "bigquery",
+        "auth_method": "service_account",
+        "location": "US"
+      }
+    },
+    {
+      "id": "bq-source-004",
+      "name": "Regression & Statistical Datasets",
+      "project_id": "muneeb-nawal-datasets",
+      "dataset_id": "regression_statistical",
+      "description": "Regression and statistical analysis datasets from R packages",
+      "tables": [
+        {
+          "table_id": "boston_housing",
+          "description": "Boston housing prices for regression analysis",
+          "rows": 506,
+          "columns": 14,
+          "local_file": "BostonHousing.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "real_estate", "task": "regression"}
+        },
+        {
+          "table_id": "cars93",
+          "description": "1993 automobile data with price and specifications",
+          "rows": 93,
+          "columns": 27,
+          "local_file": "Cars93.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "automotive", "task": "regression"}
+        },
+        {
+          "table_id": "advertising",
+          "description": "Advertising spend vs. sales regression dataset",
+          "rows": 200,
+          "columns": 4,
+          "local_file": "Advertising.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "marketing", "task": "regression"}
+        },
+        {
+          "table_id": "wage",
+          "description": "Mid-Atlantic wage dataset for regression analysis",
+          "rows": 3000,
+          "columns": 11,
+          "local_file": "Wage.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "economics", "task": "regression"}
+        },
+        {
+          "table_id": "hitters",
+          "description": "MLB hitters statistics and salaries",
+          "rows": 322,
+          "columns": 20,
+          "local_file": "Hitters.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "sports", "task": "regression"}
+        },
+        {
+          "table_id": "college",
+          "description": "US college/university statistics dataset",
+          "rows": 777,
+          "columns": 19,
+          "local_file": "College.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "education", "task": "regression"}
+        }
+      ],
+      "connection": {
+        "type": "bigquery",
+        "auth_method": "service_account",
+        "location": "US"
+      }
+    },
+    {
+      "id": "bq-source-005",
+      "name": "Time Series Datasets",
+      "project_id": "muneeb-nawal-datasets",
+      "dataset_id": "time_series",
+      "description": "Time series and forecasting datasets",
+      "tables": [
+        {
+          "table_id": "air_passengers",
+          "description": "Monthly airline passenger numbers (1949-1960)",
+          "rows": 144,
+          "columns": 2,
+          "local_file": "AirPassengers.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "transportation", "task": "forecasting"}
+        },
+        {
+          "table_id": "hflights",
+          "description": "Houston flights departure data for 2011",
+          "rows": 227496,
+          "columns": 21,
+          "local_file": "hflights.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "aviation", "task": "analysis"}
+        },
+        {
+          "table_id": "daily_min_temperatures",
+          "description": "Daily minimum temperatures in Melbourne (1981-1990)",
+          "rows": 3650,
+          "columns": 2,
+          "local_file": "daily-min-temperatures.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "weather", "task": "forecasting"}
+        },
+        {
+          "table_id": "sunspot_area",
+          "description": "Sunspot area measurements for solar activity analysis",
+          "rows": 2820,
+          "columns": 3,
+          "local_file": "sunspotarea.csv",
+          "last_modified": "2026-03-07",
+          "labels": {"domain": "astronomy", "task": "time_series"}
+        }
+      ],
+      "connection": {
+        "type": "bigquery",
+        "auth_method": "service_account",
+        "location": "US"
+      }
+    }
+  ]
+}
